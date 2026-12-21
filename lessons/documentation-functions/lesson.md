@@ -22,7 +22,7 @@ If we run the script, we will produce an output in `result` that renders as foll
 ---
 
 That is not great.
-The default and example values refernece the derivations for those packages.
+The default and example values reference the derivations for those packages.
 However, we have some tools to help us produce better documentation.
 
 Within `mkOption`, there is another attribute we can use `defaultText` which will replace `default` in the documentation.
